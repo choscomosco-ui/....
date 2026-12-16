@@ -1,19 +1,5 @@
-DELIVERY GUIDE DESK — STATIC WEBSITE
+DoorDash Help Guide website with dedicated topic pages.
 
-Files:
-- index.html: home page and local guide search
-- guides/: six educational guide articles
-- about.html, editorial-policy.html, privacy.html, terms.html, contact.html
-- assets/: stylesheet and browser-only local search
+Open index.html to preview the home page. Each help-topic card opens a separate HTML page with step-by-step guidance and the clickable site assistance number +1 (920) 345-7857.
 
-Preview:
-Open index.html in a browser, or upload the contents of this folder to your web host.
-
-Before publishing:
-1. Review every page and confirm it accurately describes your actual publisher/business.
-2. Add a real publisher email only if you want one; do not publish placeholders.
-3. Confirm your host's technical logging practices and update the privacy policy if needed.
-4. Check the live site on mobile and desktop.
-5. Use a domain and ad copy that clearly identify your own independent publisher.
-
-This site does not guarantee Google Ads approval. A compliant-looking website cannot override an account-level suspension or cure an underlying policy issue. Do not use a new site or account to evade a suspension; resolve the reason through Google's appeal process first.
+This is an independent informational resource and is not affiliated with or endorsed by DoorDash. Upload all HTML files together to the same hosting directory so the topic links continue to work.
